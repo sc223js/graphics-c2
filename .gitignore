@@ -1,0 +1,103 @@
+############################
+# Build / Intermediate Files
+############################
+
+# Premake-generated project files
+*.make
+*.ninja
+Makefile
+obj/
+ipch/
+*.pch
+*.pdb
+*.idb
+*.sdf
+*.opensdf
+*.db
+*.opendb
+*.vcxproj
+*.filters
+*.sln
+# Build folders commonly created by Premake/VS
+build/
+Build/
+bin/
+Bin/
+bin-int/
+Bin-int/
+intermediate/
+out/
+output/
+
+############################
+# Visual Studio
+############################
+
+# General
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Build results
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.exp
+
+# Visual Studio cache files
+*.user
+*.suo
+*.sln.docstates
+
+# Debug / Release
+Debug/
+debug/
+Release/
+release/
+x64/
+x86/
+ARM/
+ARM64/
+
+############################
+# C/C++ Files
+############################
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.out
+*.i
+*.ii
+*.gch
+
+##################################
+# OpenGL/GL Libraries (GLFW, GLAD)
+##################################
+
+# GLAD generated files (safe to ignore if re-generated)
+glad/bin/
+glad/build/
+glfw/build/
+
+# Shader binaries (if any generated)
+*.spv
+
+############################
+# OS / Misc
+############################
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
